@@ -1,7 +1,7 @@
 {
-  "name": "Training Edge",
-  "short_name": "Training Edge",
-  "description": "Daily training tracker: 4 strength days, 2 treadmill days, daily basics and weight trend.",
+  "name": "Lifestyle Edge",
+  "short_name": "Lifestyle Edge",
+  "description": "Daily lifestyle tracker: training, fuel, body pillars, sleep and an 8-week meditation plan.",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
@@ -9,8 +9,23 @@
   "background_color": "#0A0B0E",
   "theme_color": "#0A0B0E",
   "icons": [
-    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
-    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
-    { "src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
   ]
 }
