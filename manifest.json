@@ -1,7 +1,7 @@
 {
   "name": "Lifestyle Edge",
   "short_name": "Lifestyle Edge",
-  "description": "Daily lifestyle tracker: training, fuel, body pillars, sleep and an 8-week meditation plan.",
+  "description": "Lifestyle pillars, an 8-week meditation plan, and trends.",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
